@@ -1,0 +1,36 @@
+{
+  "info": {
+    "name": "MEN Lectures Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Lecture",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Introduction to Psychology\",\n  \"lecturer\": \"Dr. Simran Kaur\",\n  \"subject\": \"Psychology 101\",\n  \"duration\": 90,\n  \"type\": \"In-person\",\n  \"attendees\": 30\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/lectures",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "lectures"
+          ]
+        }
+      }
+    }
+  ]
+}
